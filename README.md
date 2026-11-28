@@ -19,6 +19,7 @@ I'm a computer science student who enjoys building things with data: training mo
 | Project | What it does | Stack |
 |---|---|---|
 | [Student Performance Predictor](https://github.com/SUBHAM09713/student-performance-predictor) | Predicts a student's final grade and pass/fail risk, early enough to step in | Python, scikit-learn, Streamlit |
+| [Fake News Classifier](https://github.com/SUBHAM09713/fake-news-classifier) | Detects fake news articles and explains which words drove the decision; handles data leakage from source markers | Python, NLP, TF-IDF, scikit-learn, Streamlit |
 | _More AI/ML projects coming soon_ | | |
 
 ### 📚 Currently learning
