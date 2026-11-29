@@ -1,4 +1,4 @@
-# Hi, I'm Subham 👋
+# Hi, I'm Subham Tirkey 👋
 
 **B.Tech CSE (AI & ML), 2nd year, KL University, Vijayawada**
 
@@ -34,5 +34,5 @@ I'm a computer science student who enjoys building things with data: training mo
 
 ### 📫 Reach me
 
-- LinkedIn: _add link_
+- LinkedIn: [Subham Tirkey](https://www.linkedin.com/in/subham-tirkey-0bba392a6/)
 - GitHub: [@SUBHAM09713](https://github.com/SUBHAM09713)
