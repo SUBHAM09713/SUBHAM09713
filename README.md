@@ -2,7 +2,9 @@
 
 **B.Tech CSE (AI & ML), 2nd year, KL University, Vijayawada**
 
-I'm a computer science student who enjoys building things with data: training models, cleaning messy datasets and turning experiments into small apps people can actually use. Right now I'm learning machine learning, deep learning and NLP, and I'm looking for project and research opportunities in AI/ML.
+I'm a computer science student who enjoys building things with data: training models, cleaning messy datasets and turning experiments into small apps people can actually use. Right now I'm learning machine learning, deep learning and NLP.
+
+🎯 **Looking for AI/ML internships for Summer 2027.**
 
 ### 🔧 What I work with
 
@@ -17,14 +19,19 @@ I'm a computer science student who enjoys building things with data: training mo
 
 ### 🚀 Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [Student Performance Predictor](https://github.com/SUBHAM09713/student-performance-predictor) | Predicts a student's final grade and pass/fail risk, early enough to step in | Python, scikit-learn, Streamlit |
-| [Fake News Classifier](https://github.com/SUBHAM09713/fake-news-classifier) | Detects fake news articles and explains which words drove the decision; handles data leakage from source markers | Python, NLP, TF-IDF, scikit-learn, Streamlit |
-| [Plant Disease Detector](https://github.com/SUBHAM09713/plant-disease-detector) | Identifies 38 crop leaf diseases from a photo and shows where the model looked (Grad-CAM) | PyTorch, CNN, transfer learning, Streamlit |
-| [PDF Q&A Chatbot](https://github.com/SUBHAM09713/pdf-qa-chatbot) | Chat with your PDFs: answers only from the documents, with page citations | RAG, LLM (Llama via Groq), embeddings, BM25 |
-| [Movie Recommender](https://github.com/SUBHAM09713/movie-recommender) | Compares 4 recommendation algorithms with time-based offline evaluation | Collaborative filtering, SVD, scikit-learn |
-| _More AI/ML projects coming soon_ | | |
+| Project | What it does | Key result | Stack |
+|---|---|---|---|
+| 🌿 [Plant Disease Detector](https://github.com/SUBHAM09713/plant-disease-detector) | Identifies 38 crop leaf diseases from a photo, with Grad-CAM heatmaps | 38 classes, 14 crops | PyTorch, CNN, transfer learning |
+| 📄 [PDF Q&A Chatbot](https://github.com/SUBHAM09713/pdf-qa-chatbot) | Chat with your PDFs: grounded answers with page citations | Hybrid search (embeddings + BM25) | RAG, LLMs, sentence-transformers |
+| 📰 [Fake News Classifier](https://github.com/SUBHAM09713/fake-news-classifier) | Detects fake news and explains which words drove the decision | 97.3% accuracy, leakage analysed | NLP, TF-IDF, scikit-learn |
+| 🎬 [Movie Recommender](https://github.com/SUBHAM09713/movie-recommender) | Compares 4 recommendation algorithms with time-based evaluation | SVD: +60% precision vs. baseline | Collaborative filtering, SVD |
+| 🎓 [Student Performance Predictor](https://github.com/SUBHAM09713/student-performance-predictor) | Flags at-risk students early in the year | Grade error ±1.2 / 20 (R² 0.80) | scikit-learn, Streamlit |
+
+All projects have tests running on GitHub Actions and an interactive Streamlit app.
+
+### 🌍 Open source
+
+- **[sktime](https://github.com/sktime/sktime)** (time-series ML library): [#12019](https://github.com/sktime/sktime/pull/12019) adds a docstring example to the `LogLoss` metric (under review)
 
 ### 📚 Currently learning
 
