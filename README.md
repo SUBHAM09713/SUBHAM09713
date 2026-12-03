@@ -21,7 +21,7 @@ I'm a computer science student who enjoys building things with data: training mo
 
 | Project | What it does | Key result | Stack |
 |---|---|---|---|
-| 🎓 [Campus Copilot](https://github.com/SUBHAM09713/Campus-Copilot) | AI assistant that answers KL University students' questions from official documents, with page citations | Built for real users: feedback + usage stats | RAG, LLMs, Streamlit |
+| 🎓 [Campus Copilot](https://github.com/SUBHAM09713/Campus-Copilot) | AI assistant that answers students' questions from any college's rulebook, with page citations | Built for real users: feedback + usage stats | RAG, LLMs, Streamlit |
 | 🌿 [Plant Disease Detector](https://github.com/SUBHAM09713/plant-disease-detector) | Identifies 38 crop leaf diseases from a photo, with Grad-CAM heatmaps | 38 classes, 14 crops | PyTorch, CNN, transfer learning |
 | 📄 [PDF Q&A Chatbot](https://github.com/SUBHAM09713/pdf-qa-chatbot) | Chat with your PDFs: grounded answers with page citations | Hybrid search (embeddings + BM25) | RAG, LLMs, sentence-transformers |
 | 📰 [Fake News Classifier](https://github.com/SUBHAM09713/fake-news-classifier) | Detects fake news and explains which words drove the decision | 97.3% accuracy, leakage analysed | NLP, TF-IDF, scikit-learn |
