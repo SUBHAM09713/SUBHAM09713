@@ -12,9 +12,9 @@ I'm a computer science student who enjoys building things with data: training mo
 |---|---|
 | Languages | Python, C, JavaScript |
 | ML / Data | NumPy, Pandas, scikit-learn, Matplotlib, Seaborn |
-| Deep Learning | PyTorch (CNNs, transfer learning) |
+| Deep Learning | PyTorch (CNNs, transfer learning), LoRA fine-tuning |
 | NLP / LLMs | TF-IDF, sentence embeddings, RAG |
-| Apps & Deploy | Streamlit, HTML/CSS, Docker, GitHub Actions |
+| Apps & MLOps | Streamlit, FastAPI, Docker, Prometheus, MLflow, GitHub Actions |
 | Tools | Git, Jupyter, VS Code, Linux |
 
 ### 🚀 Featured projects
@@ -22,11 +22,13 @@ I'm a computer science student who enjoys building things with data: training mo
 | Project | What it does | Key result | Stack |
 |---|---|---|---|
 | 🎓 [Campus Copilot](https://github.com/SUBHAM09713/Campus-Copilot) | AI assistant that answers students' questions from any college's rulebook, with page citations | Built for real users: feedback + usage stats | RAG, LLMs, Streamlit |
+| 📝 [LoRA Question Generator](https://github.com/SUBHAM09713/lora-question-generator) | Fine-tunes an open LLM with LoRA to turn notes into exam questions | Trains ~1% of weights on a free GPU | PyTorch, Transformers, PEFT |
+| 🛰️ [Fake News Detection API](https://github.com/SUBHAM09713/fake-news-api) | ML model as a production service with monitoring | ~300 req/s, p95 ≈ 100 ms; Docker CI | FastAPI, Docker, Prometheus |
+| 📉 [Churn Prediction + SHAP](https://github.com/SUBHAM09713/churn-prediction-shap) | Who to give a retention offer, and why | ROC-AUC 0.84; ~2× profit vs offering everyone | scikit-learn, SHAP, MLflow |
 | 🌿 [Plant Disease Detector](https://github.com/SUBHAM09713/plant-disease-detector) | Identifies 38 crop leaf diseases from a photo, with Grad-CAM heatmaps | 38 classes, 14 crops | PyTorch, CNN, transfer learning |
-| 📄 [PDF Q&A Chatbot](https://github.com/SUBHAM09713/pdf-qa-chatbot) | Chat with your PDFs: grounded answers with page citations | Hybrid search (embeddings + BM25) | RAG, LLMs, sentence-transformers |
-| 📰 [Fake News Classifier](https://github.com/SUBHAM09713/fake-news-classifier) | Detects fake news and explains which words drove the decision | 97.3% accuracy, leakage analysed | NLP, TF-IDF, scikit-learn |
-| 🎬 [Movie Recommender](https://github.com/SUBHAM09713/movie-recommender) | Compares 4 recommendation algorithms with time-based evaluation | SVD: +60% precision vs. baseline | Collaborative filtering, SVD |
-| 🎓 [Student Performance Predictor](https://github.com/SUBHAM09713/student-performance-predictor) | Flags at-risk students early in the year | Grade error ±1.2 / 20 (R² 0.80) | scikit-learn, Streamlit |
+| 🚲 [Bike Demand Forecasting](https://github.com/SUBHAM09713/bike-demand-forecasting) | 14-day demand forecasts with backtesting and prediction intervals | 5 models, calibrated 90% intervals | sktime, statsmodels |
+
+**More projects:** [Fake News Classifier](https://github.com/SUBHAM09713/fake-news-classifier) (97.3%, leakage analysis) · [Movie Recommender](https://github.com/SUBHAM09713/movie-recommender) (SVD +60% vs baseline) · [PDF Q&A Chatbot](https://github.com/SUBHAM09713/pdf-qa-chatbot) (hybrid RAG) · [Student Performance Predictor](https://github.com/SUBHAM09713/student-performance-predictor) (R² 0.80)
 
 All projects have tests running on GitHub Actions and an interactive Streamlit app.
 
