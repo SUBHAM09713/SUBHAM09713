@@ -22,7 +22,7 @@ I'm a computer science student who enjoys building things with data: training mo
 | Project | What it does | Key result | Stack |
 |---|---|---|---|
 | 🎓 [Campus Copilot](https://github.com/SUBHAM09713/Campus-Copilot) | AI assistant that answers students' questions from any college's rulebook, with page citations | Built for real users: feedback + usage stats | RAG, LLMs, Streamlit |
-| 📝 [LoRA Question Generator](https://github.com/SUBHAM09713/lora-question-generator) | Fine-tunes an open LLM with LoRA to turn notes into exam questions | Trains ~1% of weights on a free GPU | PyTorch, Transformers, PEFT |
+| 📝 [LoRA Question Generator](https://github.com/SUBHAM09713/lora-question-generator) | Fine-tunes an open LLM with LoRA to turn notes into exam questions | 100% valid format, 94% of answers found in the notes (200 unseen paragraphs); trains 0.44% of weights | PyTorch, Transformers, PEFT |
 | 🛰️ [Fake News Detection API](https://github.com/SUBHAM09713/fake-news-api) | ML model as a production service with monitoring | ~300 req/s, p95 ≈ 100 ms; Docker CI | FastAPI, Docker, Prometheus |
 | 📉 [Churn Prediction + SHAP](https://github.com/SUBHAM09713/churn-prediction-shap) | Who to give a retention offer, and why | ROC-AUC 0.84; ~2× profit vs offering everyone | scikit-learn, SHAP, MLflow |
 | 🌿 [Plant Disease Detector](https://github.com/SUBHAM09713/plant-disease-detector) | Identifies 38 crop leaf diseases from a photo, with Grad-CAM heatmaps | 99.4% accuracy, macro-F1 0.99 on 10,709 unseen leaf photos | PyTorch, CNN, transfer learning |
