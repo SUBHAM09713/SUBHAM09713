@@ -25,8 +25,8 @@ I'm a computer science student who enjoys building things with data: training mo
 | 📝 [LoRA Question Generator](https://github.com/SUBHAM09713/lora-question-generator) | Fine-tunes an open LLM with LoRA to turn notes into exam questions | Trains ~1% of weights on a free GPU | PyTorch, Transformers, PEFT |
 | 🛰️ [Fake News Detection API](https://github.com/SUBHAM09713/fake-news-api) | ML model as a production service with monitoring | ~300 req/s, p95 ≈ 100 ms; Docker CI | FastAPI, Docker, Prometheus |
 | 📉 [Churn Prediction + SHAP](https://github.com/SUBHAM09713/churn-prediction-shap) | Who to give a retention offer, and why | ROC-AUC 0.84; ~2× profit vs offering everyone | scikit-learn, SHAP, MLflow |
-| 🌿 [Plant Disease Detector](https://github.com/SUBHAM09713/plant-disease-detector) | Identifies 38 crop leaf diseases from a photo, with Grad-CAM heatmaps | 38 classes, 14 crops | PyTorch, CNN, transfer learning |
-| 🚲 [Bike Demand Forecasting](https://github.com/SUBHAM09713/bike-demand-forecasting) | 14-day demand forecasts with backtesting and prediction intervals | 5 models, calibrated 90% intervals | sktime, statsmodels |
+| 🌿 [Plant Disease Detector](https://github.com/SUBHAM09713/plant-disease-detector) | Identifies 38 crop leaf diseases from a photo, with Grad-CAM heatmaps | 99.4% accuracy, macro-F1 0.99 on 10,709 unseen leaf photos | PyTorch, CNN, transfer learning |
+| 🚲 [Bike Demand Forecasting](https://github.com/SUBHAM09713/bike-demand-forecasting) | 14-day demand forecasts with backtesting and prediction intervals | 31% lower error than the best naive baseline over 13 backtest windows | sktime, statsmodels |
 
 **More projects:** [Fake News Classifier](https://github.com/SUBHAM09713/fake-news-classifier) (97.3%, leakage analysis) · [Movie Recommender](https://github.com/SUBHAM09713/movie-recommender) (SVD +60% vs baseline) · [PDF Q&A Chatbot](https://github.com/SUBHAM09713/pdf-qa-chatbot) (hybrid RAG) · [Student Performance Predictor](https://github.com/SUBHAM09713/student-performance-predictor) (R² 0.80)
 
@@ -34,7 +34,7 @@ All projects have tests running on GitHub Actions and an interactive Streamlit a
 
 ### 🌍 Open source
 
-- **[sktime](https://github.com/sktime/sktime)** (time-series ML library): [#12019](https://github.com/sktime/sktime/pull/12019) adds a docstring example to the `LogLoss` metric (under review)
+- **[sktime](https://github.com/sktime/sktime)** (time-series ML library): [#12019](https://github.com/sktime/sktime/pull/12019) adds a docstring example to the `LogLoss` metric (open)
 
 ### 📚 Currently learning
 
